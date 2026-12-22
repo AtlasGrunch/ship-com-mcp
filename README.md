@@ -1,4 +1,6 @@
 # Ship.com MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-atlasgrunch-ship-com-mcp-17aa91bd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-atlasgrunch-ship-com-mcp-17aa91bd)
+
 
 The Ship.com MCP server connects AI assistants and agents to a Ship.com account.
 
